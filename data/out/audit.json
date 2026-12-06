@@ -43,101 +43,31 @@
  },
  {
   "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "HDFCBANK",
-  "ref": null,
-  "message": "this run's fetch failed; showing 10 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "DIXON",
-  "ref": null,
-  "message": "this run's fetch failed; showing 13 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "M&M",
-  "ref": null,
-  "message": "this run's fetch failed; showing 23 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "TATAPOWER",
-  "ref": null,
-  "message": "this run's fetch failed; showing 14 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "BEL",
-  "ref": null,
-  "message": "this run's fetch failed; showing 3 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "AARTIIND",
-  "ref": null,
-  "message": "this run's fetch failed; showing 2 filings from the last good build"
- },
- {
-  "level": "warning",
-  "check": "filings-fetch-failed",
-  "symbol": "KAYNES",
-  "ref": null,
-  "message": "this run's fetch failed; showing 13 filings from the last good build"
- },
- {
-  "level": "warning",
   "check": "results-without-figures",
   "symbol": "ULTRACEMCO",
   "ref": "ULTRACEMCO-ecfa8dcc-3d38-4e9e-9f31-a6c754c4447c",
-  "message": "Closure of Trading Window (3d old)"
+  "message": "Closure of Trading Window (5d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "MAXHEALTH",
   "ref": "MAXHEALTH-3b52d847-4d39-4fc6-8ec1-7d69e65c9742",
-  "message": "Outcome Of Board Meeting (3d old)"
- },
- {
-  "level": "warning",
-  "check": "unclear-headline",
-  "symbol": "TATASTEEL",
-  "ref": "TATASTEEL-8c4bdedd-f52c-4f71-a3b3-bfccc0f2cae1",
-  "message": "material M&A filing shows only “Acquisition”"
+  "message": "Outcome Of Board Meeting (5d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "TATAPOWER",
   "ref": "TATAPOWER-3de57b54-efa3-4790-9b4c-020b2887de9b",
-  "message": "Outcome Of The Financial Results For The Quarter And Half Ye (23d old)"
+  "message": "Outcome Of The Financial Results For The Quarter And Half Ye (25d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "TATASTEEL",
   "ref": "TATASTEEL-4f4ea23c-0c48-4420-a9bc-7e963dd8cefe",
-  "message": "Results - Financial Results For Quarter And Half Year Ended  (27d old)"
- },
- {
-  "level": "warning",
-  "check": "results-without-figures",
-  "symbol": "M&M",
-  "ref": "M&M-6ae4d2cf-d54b-4a21-8968-650c79503b76",
-  "message": "Un-Audited Standalone And Consolidated Financial Results Of  (29d old)"
- },
- {
-  "level": "warning",
-  "check": "duplicate-filings",
-  "symbol": "TATASTEEL",
-  "ref": null,
-  "message": "M&A on 2026-11-23 twice: TATASTEEL-e675e572-7750-4235-a310-600bc546cd6a / TATASTEEL-8c4bdedd-f52c-4f71-a3b3-bfccc0f2cae1"
+  "message": "Results - Financial Results For Quarter And Half Year Ended  (29d old)"
  },
  {
   "level": "info",
