@@ -43,31 +43,73 @@
  },
  {
   "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "LT",
+  "ref": null,
+  "message": "this run's fetch failed; showing 7 filings from the last good build"
+ },
+ {
+  "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "BAJFINANCE",
+  "ref": null,
+  "message": "this run's fetch failed; showing 12 filings from the last good build"
+ },
+ {
+  "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "HDFCBANK",
+  "ref": null,
+  "message": "this run's fetch failed; showing 9 filings from the last good build"
+ },
+ {
+  "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "M&M",
+  "ref": null,
+  "message": "this run's fetch failed; showing 13 filings from the last good build"
+ },
+ {
+  "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "CIPLA",
+  "ref": null,
+  "message": "this run's fetch failed; showing 6 filings from the last good build"
+ },
+ {
+  "level": "warning",
+  "check": "filings-fetch-failed",
+  "symbol": "HINDUNILVR",
+  "ref": null,
+  "message": "this run's fetch failed; showing 5 filings from the last good build"
+ },
+ {
+  "level": "warning",
   "check": "results-without-figures",
   "symbol": "ULTRACEMCO",
   "ref": "ULTRACEMCO-ecfa8dcc-3d38-4e9e-9f31-a6c754c4447c",
-  "message": "Closure of Trading Window (5d old)"
+  "message": "Closure of Trading Window (6d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "MAXHEALTH",
   "ref": "MAXHEALTH-3b52d847-4d39-4fc6-8ec1-7d69e65c9742",
-  "message": "Outcome Of Board Meeting (5d old)"
+  "message": "Outcome Of Board Meeting (6d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "TATAPOWER",
   "ref": "TATAPOWER-3de57b54-efa3-4790-9b4c-020b2887de9b",
-  "message": "Outcome Of The Financial Results For The Quarter And Half Ye (25d old)"
+  "message": "Outcome Of The Financial Results For The Quarter And Half Ye (26d old)"
  },
  {
   "level": "warning",
   "check": "results-without-figures",
   "symbol": "TATASTEEL",
   "ref": "TATASTEEL-4f4ea23c-0c48-4420-a9bc-7e963dd8cefe",
-  "message": "Results - Financial Results For Quarter And Half Year Ended  (29d old)"
+  "message": "Results - Financial Results For Quarter And Half Year Ended  (30d old)"
  },
  {
   "level": "info",
